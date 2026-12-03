@@ -17,7 +17,7 @@ Un DataSet con 1.600.000 registros y otro con 497 registros.
         * Query =
         * User =
         * Text of the tweet
-    * Como la columna Query tiene un unico valore (NO_QUERY), procedí a eliminarla.
+    * Como la columna Query tiene un unico valor (NO_QUERY), procedí a eliminarla.
     * Hay 1685 tweets duplicados, pero por ser una proporción muy pequeña del conjunto de datos (0,11%), elijo no hacer nada con ellos.
     *
     
