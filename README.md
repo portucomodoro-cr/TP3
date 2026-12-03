@@ -4,7 +4,7 @@
 
 ### 01_lectura_y_discovery
 
-Esta Notebook de JupyterLad, contiene la lectura y procesamiento de dos conjuntos de datos.
+Esta Notebook de JupyterLab, contiene la lectura y procesamiento de dos conjuntos de datos.
 Un DataSet con 1.600.000 registros y otro con 497 registros.
 
  * DataSet con 1.600.000 registros:
